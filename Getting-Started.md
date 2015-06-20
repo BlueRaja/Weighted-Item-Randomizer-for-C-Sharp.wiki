@@ -21,7 +21,7 @@ public interface IWeightedRandomizer<TKey> : ICollection<TKey>
 ```
 The primary methods of importance are `Add(TKey key, int weight)`, `NextWithReplacement()` and `NextWithRemoval()`.
 
-* `Add(TKey key, int weight)` adds an item to the list with the given weight.  `weight` must be a positive integer.  Larger weights are more likely to be chosen.  An item cannot be added to the list twice.
+* `Add(TKey key, int weight)` adds an item to the list with the given weight.  `weight` must be a non-negative integer.  Larger weights are more likely to be chosen.  An item cannot be added to the list twice.
 * `NextWithReplacement()` selects a random item from the list, and puts it back so that it can be chosen again.
 * `NextWithRemoval()` selects a random item from the list and removes it, so it cannot be chosen again.
 
