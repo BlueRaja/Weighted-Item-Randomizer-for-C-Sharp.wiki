@@ -1,8 +1,10 @@
 ### Adding the Weighted Item Randomizer to your project ###
 
-1.  [Add](http://msdn.microsoft.com/en-us/library/ms173814.aspx) `Weighted Randomizer/Weighted Randomizer.csproj` to your solution.
-2.  [Reference](http://msdn.microsoft.com/en-us/library/wkze6zky%28v=vs.80%29.aspx) the `Weighted Randomizer` project from any projects you want to use it from.
-3.  Add `using Weighted_Randomizer` to the top of any files you want to use it from.
+1. Right-click your project in Visual Studio and choose "Manage NuGet Packages".
+2. Under 'Browse', search for `WeightedRandomizer`, then click 'Install'.
+3. Remember to add `using Weighted_Randomizer;` to the top of any classes you want to use it from.
+
+Alternatively, you could clone this repo and add the project to your Visual Studio solution.
 
 ### Using the Weighted Item Randomizer ###
 
